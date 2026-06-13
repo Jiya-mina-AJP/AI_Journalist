@@ -1,0 +1,82 @@
+[
+  {
+    "topic": "business and finance",
+    "source": "both",
+    "timestamp": "2026-06-14 00:07:53",
+    "chat_history": [
+      {
+        "role": "assistant",
+        "type": "text",
+        "content": "Welcome to Easifai! Let's get your customized news broadcast. <br><br><strong>Step 1: What topic would you like to cover today?</strong>"
+      },
+      {
+        "role": "user",
+        "type": "text",
+        "content": "business and finance"
+      },
+      {
+        "role": "assistant",
+        "type": "text",
+        "content": "Understood! I've saved <strong>business and finance</strong> as the summary topic. <br><br><strong>Step 2: Choose your data sources.</strong> Select or type <strong>'news'</strong> (Google News Only), <strong>'reddit'</strong> (Reddit Only), or <strong>'both'</strong> (Google News and Reddit)."
+      },
+      {
+        "role": "user",
+        "type": "text",
+        "content": "both"
+      },
+      {
+        "role": "assistant",
+        "type": "player",
+        "topic": "business and finance",
+        "source": "both",
+        "timestamp": "2026-06-14 00:07:53",
+        "audio_unavailable": true
+      },
+      {
+        "role": "assistant",
+        "type": "text",
+        "content": "\u2705 Broadcast generated! Press play above to listen. Type a new topic anytime to generate another."
+      }
+    ]
+  },
+  {
+    "topic": "Artificial Intelligence",
+    "source": "both",
+    "timestamp": "2026-06-14 01:01:33",
+    "chat_history": [
+      {
+        "role": "assistant",
+        "type": "text",
+        "content": "Welcome to Easifai! Let's get your customized news broadcast. <br><br><strong>Step 1: What topic would you like to cover today?</strong>"
+      },
+      {
+        "role": "user",
+        "type": "text",
+        "content": "Artificial Intelligence"
+      },
+      {
+        "role": "assistant",
+        "type": "text",
+        "content": "Understood! I've saved <strong>Artificial Intelligence</strong> as the summary topic. <br><br><strong>Step 2: Choose your data sources.</strong> Select or type <strong>'news'</strong> (Google News Only), <strong>'reddit'</strong> (Reddit Only), or <strong>'both'</strong> (Google News and Reddit)."
+      },
+      {
+        "role": "user",
+        "type": "text",
+        "content": "both"
+      },
+      {
+        "role": "assistant",
+        "type": "player",
+        "topic": "Artificial Intelligence",
+        "source": "both",
+        "timestamp": "2026-06-14 01:01:33",
+        "audio_unavailable": true
+      },
+      {
+        "role": "assistant",
+        "type": "text",
+        "content": "\u2705 Broadcast generated! Press play above to listen. Type a new topic anytime to generate another."
+      }
+    ]
+  }
+]
